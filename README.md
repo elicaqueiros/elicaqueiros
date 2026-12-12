@@ -30,7 +30,6 @@ Sistema desenvolvido em JavaScript para gerenciamento de uma equipe gamer.
 
 ###  Formulário com Validação
 Projeto colaborativo desenvolvido durante o Programa Trilhas, utilizando HTML, CSS e JavaScript.
-m
 [Ver projeto](https://github.com/gabrielsx1805/desafio_trilhas_2)
 
 ## Meus objetivos
