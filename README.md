@@ -40,7 +40,7 @@ Continuar aprendendo, desenvolver projetos cada vez mais completos e ampliar meu
 
 - GitHub: [@elicaqueiros](https://github.com/elicaqueiros)
 - Portfólio: [Ver Projeto](https://elicaqueiros.github.io/portifolio-trilhas/)
-- LinkedIn: Adicionar meu perfil em breve.
+- LinkedIn: [Ver Perfil no LinkedIn](https://www.linkedin.com/in/%C3%A9lica-queiros-48a880444/?isSelfProfile=true)
 - Instagram: [@elicaqueiros]()
 
 ---
