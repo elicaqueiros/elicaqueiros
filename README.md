@@ -1,16 +1,49 @@
-## Hi there 👋
+# Oii! Eu sou a Élica Queirós 
+Estudante de Desenvolvimento Front-end | Programa Trilhas
+Seja bem-vindo(a) ao meu GitHub! Sou estudante de tecnologia e estou desenvolvendo minhas habilidades na área de programação por meio de estudos, desafios e projetos práticos. Atualmente, estou construindo minha trajetória no desenvolvimento de software, explorando diferentes tecnologias e buscando transformar meus aprendizados em projetos.
 
-<!--
-**elicaqueiros/elicaqueiros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+-  Estudando desenvolvimento Front-end.
+-  Aprendendo e praticando programação por meio de projetos.
+-  Interessada em tecnologia, inovação e desenvolvimento de soluções.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Tecnologias e ferramentas
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+##  Principais projetos
+
+###  Casa em Chamas
+Jogo desenvolvido em HTML com temática de resgate e exploração.
+
+[Ver projeto](https://github.com/elicaqueiros/casa-em-chamas)
+
+###  Sistema Gamer
+Sistema desenvolvido em JavaScript para gerenciamento de uma equipe gamer.
+
+[Ver projeto](https://github.com/elicaqueiros/Sistema-gamer)
+
+###  Formulário com Validação
+Projeto colaborativo desenvolvido durante o Programa Trilhas, utilizando HTML, CSS e JavaScript.
+m
+[Ver projeto](https://github.com/gabrielsx1805/desafio_trilhas_2)
+
+## Meus objetivos
+
+Continuar aprendendo, desenvolver projetos cada vez mais completos e ampliar meus conhecimentos em tecnologia.
+
+## Onde me encontrar
+
+- GitHub: [@elicaqueiros](https://github.com/elicaqueiros)
+- Portfólio: Em atualização.
+- LinkedIn: Adicionar meu perfil em breve.
+- Instagram: [@elicaqueiros]()
+
+---
+
+ Obrigada por visitar meu perfil!
